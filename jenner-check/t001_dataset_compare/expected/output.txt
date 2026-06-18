@@ -1,0 +1,10 @@
+                                  Dataset-level metadata comparison (common datasets)                                   
+
+
+memname  nvar1  nvar2  nobs1  nobs2
+-------  -----  -----  -----  -----
+AE          12     12    340    315
+DM          18     17     55     55
+LB          24     24   1820   1750
+VS          10     10    600    600
+

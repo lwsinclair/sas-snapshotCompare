@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_dataset_compare",
+  "source_file": "snapshotCompare.sas",
+  "source_blob_sha": "ed530a8b3fad674335c49414cf2e786428a05698",
+  "source_commit": "70c5356efd04494ad31751d7cc0b48f484dac122",
+  "tier": "real_data",
+  "notes": "Dataset-level comparison core (lines ~680-754). The macro reads dataset metadata from dictionary.tables for two external SAS libraries; here Path1Datasets/Path2Datasets are supplied as inline mock metadata so the MERGE by memname, NewDatasets/MissingDatasets accumulation, and metadata-disparity traffic-light array logic run verbatim. Windows-only fopen/finfo file-attribute capture (size/created/modified) dropped; nvar/nobs comparison retained."
+}

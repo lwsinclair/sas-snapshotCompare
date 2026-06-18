@@ -1,0 +1,8 @@
+                                        Rename lists built from column metadata                                         
+
+
+ side                                                                            list
+-----  ------------------------------------------------------------------------------
+Path1  nvar = nvar1 nobs = nobs1 size = size1 created = created1 modified = modified1
+Path2  nvar = nvar2 nobs = nobs2 size = size2 created = created2 modified = modified2
+

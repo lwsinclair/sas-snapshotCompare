@@ -1,0 +1,8 @@
+{
+  "bundle": "t002_rename_list_builder",
+  "source_file": "snapshotCompare.sas",
+  "source_blob_sha": "ed530a8b3fad674335c49414cf2e786428a05698",
+  "source_commit": "70c5356efd04494ad31751d7cc0b48f484dac122",
+  "tier": "real_data",
+  "notes": "PROC SQL rename-list builder (lines ~663-674 / ~796-804). The macro selects catx(' = ', name, cats(name, put(n,3.))) INTO a separated-by macro variable from column metadata to build var=varN RENAME lists before merging snapshots. Driven against a small column-metadata table standing in for dictionary.columns. Adapted to two single-target SELECT INTO statements (the original combines both into one multi-target INTO); the rename expression and intent are unchanged."
+}

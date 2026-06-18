@@ -1,0 +1,11 @@
+                                            Detail-to-report dispatch matrix                                            
+
+
+          Detail  DS  Var  ID
+----------------  --  ---  --
+ALL                1    1   1
+DATASET_VARIABLE   1    1   0
+VAR                0    1   0
+ID                 0    0   1
+SUBJECT            0    0   1
+

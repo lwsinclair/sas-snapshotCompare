@@ -1,0 +1,12 @@
+{
+  "_captured_at": "2026-06-18T19:45:00Z",
+  "_captured_run_id": "r_019edc52ce1a7862b7a8874d880f721a",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "--> Path1Datasets rename list: nvar = nvar1 nobs = nobs1 size = size1 created = created1 modified = modified1",
+    "--> Path2Datasets rename list: nvar = nvar2 nobs = nobs2 size = size2 created = created2 modified = modified2"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

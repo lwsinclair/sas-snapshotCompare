@@ -1,0 +1,8 @@
+{
+  "bundle": "t003_detail_dispatch",
+  "source_file": "snapshotCompare.sas",
+  "source_blob_sha": "ed530a8b3fad674335c49414cf2e786428a05698",
+  "source_commit": "70c5356efd04494ad31751d7cc0b48f484dac122",
+  "tier": "real_data",
+  "notes": "Detail-parameter dispatch (DSRegex/VarRegex/IDRegex + %sysfunc(prxmatch) at lines ~158-160, 659, 771, 863). Drives the macro's report-section selection logic verbatim over ALL / DATASET VARIABLE / VAR / ID / SUBJECT and emits a dispatch matrix dataset. No external libraries or filesystem needed."
+}
